@@ -3,10 +3,21 @@
   
 # Hi there, I'm Rinat 👋
 
-## Frontend Developer | Systems Analyst
-### rinat2102f@gmail.com
+## Systems Analyst & Frontend Developer
 
 </div>
+
+## Connect With Me
+
+<div align="center">
+  
+[![Telegram](https://img.shields.io/badge/@yarche551-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yarche551)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinat-sh/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yarche551/)
+E-mail: rinat2102f@gmail.com
+</div>
+
+<div align="center">
 
 ---
 ## About Me
@@ -41,7 +52,7 @@
 
 **Frontend & Mobile Development**
 
-![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
+![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery,RxJS,NgRx)
 
 **Backend**
 
@@ -49,7 +60,7 @@
 
 **Development Tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,neovim,vim,vscode,figma)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,neovim,vim,vscode,figma,gulp,Grunt)
 
 **Operating Systems**
 
@@ -83,18 +94,5 @@
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yarche551&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
 </div>
-
----
-
-## Connect With Me
-
-<div align="center">
-  
-[![Telegram](https://img.shields.io/badge/@yarche551-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yarche551)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinat-sh/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yarche551/)
-</div>
-
-<div align="center">
 
 </div>
