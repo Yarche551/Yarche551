@@ -27,23 +27,23 @@
 
 ### Programming Languages
 
-![Languages](https://skillicons.dev/icons?i=js,ts,python,cpp,cs)
+![Languages](https://skillicons.dev/icons?i=js,ts,python)
 
 ### Frontend Development
 
-![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,react,tailwind,bootstrap,jquery)
+![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
 
 ### Backend & Databases
 
-![Backend](https://skillicons.dev/icons?i=fastapi,sqlite,mysql)
+![Backend](https://skillicons.dev/icons?i=fastapi,mysql)
 
 ### Development Tools
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,neovim,vscode,figma)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,neovim,vim,vscode,figma)
 
 ### Operating Systems
 
-![OS](https://skillicons.dev/icons?i=apple,linux,arch,debian,windows)
+![OS](https://skillicons.dev/icons?i=manjaro,debian,windows)
 
 ---
 
