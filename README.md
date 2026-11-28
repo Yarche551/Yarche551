@@ -49,9 +49,6 @@
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
 
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white)
-
 **Backend Development**
 
 ![Backend](https://skillicons.dev/icons?i=fastapi,nestjs)
@@ -65,8 +62,6 @@
 **Build Tools & Version Control**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,gulp)
-
-![Grunt](https://img.shields.io/badge/Grunt-FBA919?style=for-the-badge&logo=grunt&logoColor=white)
 
 **Editors & Design Tools**
 
@@ -86,9 +81,6 @@
 ![UML](https://img.shields.io/badge/UML-24292e?style=for-the-badge)
 ![IDEF0](https://img.shields.io/badge/IDEF0-24292e?style=for-the-badge)
 ![EPC](https://img.shields.io/badge/EPC-24292e?style=for-the-badge)
-
-![Tools](https://skillicons.dev/icons?i=postman)
-
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 - Business Process Modeling
