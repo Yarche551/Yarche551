@@ -2,7 +2,7 @@
 <div align="center">
 # Hi there, I'm Rinat 👋
 
-**Frontend Developer | Systems Analysis & Engineering Student**
+**Frontend Developer | Systems Analyst
 </div>
 
 ---
@@ -18,25 +18,10 @@
 ---
 
 ## Tech Stack
-
-### Programming Languages
-
 ![Languages](https://skillicons.dev/icons?i=js,ts,python)
-
-### Frontend Development
-
 ![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
-
-### Backend & Databases
-
 ![Backend](https://skillicons.dev/icons?i=fastapi,mysql)
-
-### Development Tools
-
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,webpack,neovim,vim,vscode,figma)
-
-### Operating Systems
-
 ![OS](https://skillicons.dev/icons?i=linux,windows)
 
 ---
