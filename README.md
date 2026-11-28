@@ -8,7 +8,6 @@
 [![Telegram](https://img.shields.io/badge/@yarche551-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yarche551)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinat-sh/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yarche551/)
-[![Email](https://img.shields.io/badge/rinat2102f@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinat2102f@gmail.com)
 
 </div>
 
@@ -34,8 +33,6 @@
 
 - Business process analysis and operational management.
 - Professional development in enterprise information systems.
-
-[View my LinkedIn profile](https://www.linkedin.com/in/rinat-sh/)
 
 ---
 
