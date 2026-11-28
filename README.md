@@ -4,6 +4,7 @@
 # Hi there, I'm Rinat 👋
 
 ## Frontend Developer | Systems Analyst
+### rinat2102f@gmail.com
 
 </div>
 
@@ -41,16 +42,10 @@
 **Frontend & Mobile Development**
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
-![Mobile](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 
 **Backend**
 
 ![Backend](https://skillicons.dev/icons?i=fastapi,nestjs)
-
-**Databases & Enterprise Systems**
-
-![SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge)
-![SAP](https://img.shields.io/badge/SAP_ERP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 
 **Development Tools**
 
