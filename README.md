@@ -13,7 +13,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - 🎓 Studying Systems Analysis and Management at Moscow Aviation Institute.
 - 💻 Interested in frontend development and software engineering.
@@ -23,7 +23,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 
@@ -47,16 +47,7 @@
 
 ---
 
-## 🔬 Areas of Interest
-- Frontend & Web Development
-- Systems Analysis and Engineering
-- Mathematical and Computer Modeling
-- Business Process Automation
-- Artificial Intelligence
-- Enterprise Information Systems
----
-
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -71,17 +62,15 @@
 ---
 
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <div align="center">
   
 [![Telegram](https://img.shields.io/badge/@yarche551-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yarche551)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinat2102f@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinat-sh/)
-[![HH.ru](https://img.shields.io/badge/HH.ru-D6001C?style=for-the-badge&logoColor=white)](YOUR_RESUME_URL)
-
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yarche551/)
 </div>
 ---
-
 <div align="center">
+
 </div>
