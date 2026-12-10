@@ -46,10 +46,6 @@
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,scss,angular,tailwind,bootstrap,jquery)
 
-**Backend Development**
-
-![Backend](https://skillicons.dev/icons?i=fastapi,nestjs)
-
 **Databases & Enterprise Systems**
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
@@ -87,13 +83,5 @@
 - Enterprise Information Systems
 - Stakeholder Management
 - User Stories
-
----
-
-## Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yarche551&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
 
 </div>
